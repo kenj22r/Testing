@@ -1,0 +1,10 @@
+{
+    "item_1": {
+        "pro": "Apple",
+        "price": 30.0
+    },
+    "item_2": {
+        "pro": "Manga",
+        "price": 30.0
+    }
+}
